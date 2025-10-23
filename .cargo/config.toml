@@ -1,0 +1,5 @@
+[alias]
+demo = "run --quiet"
+
+[env]
+RUST_BACKTRACE = "1"
